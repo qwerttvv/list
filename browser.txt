@@ -3047,7 +3047,6 @@ www.aolnews.com
 ||gtv.org
 ||gtv1.org
 ||guaguass.com
-||guancha.org
 ||guangming.com.my
 ||guardster.com
 ||guishan.org
@@ -3813,7 +3812,6 @@ www.aolnews.com
 ||lexica.art
 ||lflinkup.com
 ||lflinkup.net
-||lhakar.org
 ||lhasocialwork.org
 ||li.taipei
 ||liangyou.net
@@ -5348,7 +5346,6 @@ www.aolnews.com
 ||shopping.com
 ||shopping.yahoo.co.jp
 ||shortconn.im.qcloud.com
-||showhaotu.com
 ||showtime.jp
 ||showwe.tw
 ||shuaiapi.com
@@ -5610,7 +5607,6 @@ www.aolnews.com
 ||strikingly.com
 ||stripchat.cam
 ||strongvpn.com
-||student.tw
 ||studentsforafreetibet.org
 ||studybuddhism.com
 ||stumbleupon.com
@@ -5690,7 +5686,6 @@ www.aolnews.com
 ||taipeisociety.org
 ||taipeitimes.com
 ||taisounds.com
-||taiwan-sex.com
 ||taiwanbible.com
 ||taiwancon.com
 ||taiwandaily.net
@@ -5754,6 +5749,7 @@ www.aolnews.com
 ||tdtv.com.tw
 ||teachparentstech.org
 ||teamamericany.com
+||teamorouter.com
 ||techbang.com
 ||techcrunch.com
 ||technews.tw
@@ -6287,7 +6283,6 @@ www.aolnews.com
 ||uscg.mil
 ||uscnpm.org
 ||use.typekit.net
-||usefreevpn.com
 ||usercontent.goog
 ||usfk.mil
 ||ushmm.org
