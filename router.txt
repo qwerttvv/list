@@ -1248,6 +1248,7 @@ gov.taipei
 htx.com
 veed.io
 yts.am
+cohere.com
 punjab.gov.in
 matrix.org
 tw.pixtastock.com
@@ -2912,6 +2913,7 @@ business.page
 businessmessages.google
 busu.org
 busytrade.com
+buygpt.pro
 buzzhand.com
 buzzorange.com
 bvpn.com

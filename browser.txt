@@ -1280,6 +1280,7 @@ www.aolnews.com
 ||businessweek.com
 ||businessweekly.com.tw
 ||busytrade.com
+||buygpt.pro
 ||buzzfeed.com
 ||buzzhand.com
 ||buzzorange.com
@@ -1648,6 +1649,7 @@ www.aolnews.com
 ||codeskulptor.org
 ||cofacts.tw
 ||coffeemanga.to
+||cohere.com
 ||coinbase.com
 ||coinbene.com
 ||coinegg.com
