@@ -807,6 +807,7 @@ www.aolnews.com
 ||arena.ai
 ||arena.taipei
 ||arethusa.su
+||arhivach.ng
 ||arlingtoncemetery.mil
 ||army.mil
 ||art4tibet1998.org
@@ -2389,7 +2390,6 @@ www.aolnews.com
 ||forum.slime.com.tw
 ||forum.tvb.com
 ||forum4hk.com
-||fotile.me
 ||fountmedia.io
 ||fourface.nodesnoop.com
 ||fourthinternational.org
@@ -4092,7 +4092,6 @@ www.aolnews.com
 ||microvpn.com
 ||middle-way.net
 ||midphoto.com
-||mihk.hk
 ||mihr.com
 ||mihua.org
 ||mij.rip
@@ -4479,7 +4478,6 @@ www.aolnews.com
 ||noxinfluencer.com
 ||npa.go.jp
 ||npm.edu.tw
-||npnt.me
 ||npsboost.com
 ||nqu.edu.tw
 ||nrk.no
@@ -5741,7 +5739,6 @@ www.aolnews.com
 ||tbtemple.org.uk
 ||tbthouston.org
 ||tccwonline.org
-||tcewf.org
 ||tchrd.org
 ||tcmb.culture.tw
 ||tcmbdata.culture.tw
@@ -5829,6 +5826,7 @@ www.aolnews.com
 ||theinitium.com
 ||theintercept.com
 ||thelallantop.com
+||themoviedb.org
 ||thenewslens.com
 ||theonlinecitizen.com
 ||thepiratebay.ee
@@ -6189,7 +6187,6 @@ www.aolnews.com
 ||twitturk.com
 ||twitturly.com
 ||twitvid.com
-||twiyia.com
 ||twkan.com
 ||twnorth.org.tw
 ||twreporter.org
@@ -6206,6 +6203,7 @@ www.aolnews.com
 ||tycool.com
 ||typekit.net
 ||typepad.com
+||typesafe.ai
 ||typeset.io
 ||typora.io
 ||u15.info
@@ -6306,7 +6304,6 @@ www.aolnews.com
 ||uwants.com
 ||uyghur-archive.com
 ||uyghur-j.org
-||uyghur.co.uk
 ||uyghuraa.org
 ||uyghuramerican.org
 ||uyghurbiz.org
@@ -6393,6 +6390,7 @@ www.aolnews.com
 ||vmixcore.com
 ||vmpsoft.com
 ||vnet.link
+||vo.live
 ||voa-11.akacast.akamaistream.net
 ||voa.mobi
 ||voacambodia.com
@@ -6742,7 +6740,6 @@ www.aolnews.com
 ||xiaolan.me
 ||xiaoma.org
 ||xiaomi.eu
-||xiaoxue.iis.sinica.edu.tw
 ||xiaxiaoqiang.net
 ||xicons.org
 ||xiezhua.com
