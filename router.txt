@@ -1148,6 +1148,7 @@ vaticannews.va
 voanews.com
 freeones.com
 handelsblatt.com
+ehgt.org
 excite.co.jp
 huaren.us
 nutaku.net
@@ -2349,6 +2350,7 @@ forum.slime.com.tw
 sosad.fun
 psiphon.ca
 passion.com
+nhentai.com
 threadreaderapp.com
 minkch.com
 itasoftware.com
@@ -4389,6 +4391,7 @@ isupportuyghurs.org
 italiatibet.org
 itemfix.com
 itigerup.com
+itsacg.com
 itshidden.com
 itweet.net
 iu45.com
