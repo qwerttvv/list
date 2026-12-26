@@ -710,6 +710,7 @@ www.aolnews.com
 ||annas-archive.gl
 ||annas-archive.li
 ||annas-archive.pk
+||anntw.com
 ||anobii.com
 ||anonfiles.com
 ||anontext.com
@@ -1269,11 +1270,13 @@ www.aolnews.com
 ||bullogger.com
 ||bumingbai.net
 ||bunbunhk.com
+||bunshun.jp
 ||busayari.com
 ||business-humanrights.org
 ||business.page
 ||business.site
 ||businessinsider.com
+||businessinsider.jp
 ||businessmessages.google
 ||businesstimes.com.sg
 ||businesstoday.com.tw
@@ -1458,6 +1461,8 @@ www.aolnews.com
 ||chenshan20042005.wordpress.com
 ||cherrysave.com
 ||chhongbi.org
+||chiangraitimes.com
+||chibanippo.co.jp
 ||chii.in
 ||china-mmm.net
 ||china-review.com.ua
@@ -1550,6 +1555,7 @@ www.aolnews.com
 ||cht.com.tw
 ||chubold.com
 ||chubun.com
+||chugoku-np.co.jp
 ||chuizi.net
 ||churchinhongkong.org
 ||chushigangdrug.ch
@@ -1633,7 +1639,7 @@ www.aolnews.com
 ||cnbc.com
 ||cnbeta.com.tw
 ||cnd.org
-||cnineu.com
+||cnews.com.tw
 ||cnnews.chosun.com
 ||cnpolitics.org
 ||cnproxy.com
@@ -1875,6 +1881,7 @@ www.aolnews.com
 ||dharamsalanet.com
 ||dharmakara.net
 ||dhcp.biz
+||diamond.jp
 ||diaoyuislands.org
 ||difangwenge.org
 ||digg.com
@@ -2492,7 +2499,6 @@ www.aolnews.com
 ||fuchsia.dev
 ||fuckccp.com
 ||fuckccp.xyz
-||fuckgfw.org
 ||fulione.com
 ||fullerconsideration.com
 ||fullservicegame.com
@@ -3054,6 +3060,7 @@ www.aolnews.com
 ||guardster.com
 ||guishan.org
 ||gumroad.com
+||gunosy.com
 ||gunsamerica.com
 ||guruonline.hk
 ||gutteruncensored.com
@@ -3239,6 +3246,7 @@ www.aolnews.com
 ||hnntube.com
 ||ho5ho.com
 ||hojemacau.com.mo
+||hokkaido-np.co.jp
 ||hola.com
 ||hola.org
 ||hole.thu.monster
@@ -3346,6 +3354,7 @@ www.aolnews.com
 ||hypothes.is
 ||hysteria.network
 ||i-cable.com
+||i-meihua.com
 ||i-part.com.tw
 ||i.111666.best
 ||i.lithium.com
@@ -3553,6 +3562,7 @@ www.aolnews.com
 ||iyouport.org
 ||izaobao.us
 ||izlesem.org
+||j-cast.com
 ||j.mp
 ||jable.tv
 ||jackjia.com
@@ -3585,6 +3595,7 @@ www.aolnews.com
 ||javseen.com
 ||javtiful.com
 ||javtrailers.com
+||jbpress.ismedia.jp
 ||jbtalks.cc
 ||jcpenney.com
 ||jdwsy.com
@@ -3664,10 +3675,12 @@ www.aolnews.com
 ||kagyunews.com.hk
 ||kagyuoffice.org
 ||kagyuoffice.org.tw
+||kaigpt.ai
 ||kakao.com
 ||kakaocdn.net
 ||kakaocorp.com
 ||kanald.com.tr
+||kanaloco.jp
 ||kannewyork.com
 ||kanshifang.com
 ||kantie.org
@@ -3758,6 +3771,7 @@ www.aolnews.com
 ||kxsw.life
 ||kyofun.com
 ||kyohk.net
+||kyoto-np.co.jp
 ||kzaobao.com
 ||kzeng.info
 ||lab.skk.moe
@@ -4368,7 +4382,9 @@ www.aolnews.com
 ||newmitbbs.com
 ||news.com.au
 ||news.ebc.net.tw
+||news.livedoor.com
 ||news.mt.co.kr
+||news.ntv.co.jp
 ||news.seehua.com
 ||news.tvbs.com.tw
 ||news.ycombinator.com
@@ -4379,8 +4395,10 @@ www.aolnews.com
 ||newsblur.com
 ||newsdetox.ca
 ||newsdh.com
+||newsdig.tbs.co.jp
 ||newshub.co.nz
 ||newsmax.com
+||newspicks.com
 ||newstamago.com
 ||newstapa.org
 ||newstarnet.com
@@ -4423,6 +4441,7 @@ www.aolnews.com
 ||nic.youtube
 ||nicoseiga.jp
 ||nicovideo.jp
+||nifty.com
 ||nightswatch.top
 ||nikke-en.com
 ||nikke-jp.com
@@ -4433,6 +4452,7 @@ www.aolnews.com
 ||ninjacloak.com
 ||ninjaproxy.ninja
 ||nirsoft.net
+||nishinippon.co.jp
 ||nitter.cc
 ||nitter.net
 ||niu.moe
@@ -4813,6 +4833,7 @@ www.aolnews.com
 ||pinterest.ph
 ||pinterest.pt
 ||pinterest.se
+||pinview.com.tw
 ||pionex.com
 ||pipii.tv
 ||piring.com
@@ -4919,6 +4940,7 @@ www.aolnews.com
 ||presentationzen.com
 ||presentdangerchina.org
 ||president.ir
+||president.jp
 ||presidentlee.tw
 ||pressreader.com
 ||prestige-av.com
@@ -5426,12 +5448,14 @@ www.aolnews.com
 ||slides.com
 ||slides.new
 ||slideshare.net
+||slownews.com
 ||slutload.com
 ||slutmoonbeam.com
 ||slyip.com
 ||slyip.net
 ||sm-miracle.com
 ||smartdnsproxy.com
+||smartnews.com
 ||smashwords.com
 ||smchbooks.com
 ||smh.com.au
@@ -5706,6 +5730,7 @@ www.aolnews.com
 ||taiwannews.com.tw
 ||taiwanplus.com
 ||taiwanstay.net.tw
+||taiwantimes.com.tw
 ||taiwantoday.tw
 ||taiwantp.net
 ||taiwantt.org.tw
@@ -5727,6 +5752,7 @@ www.aolnews.com
 ||tapatalk.com
 ||taptap.io
 ||tardigrade.io
+||taronews.tw
 ||taup.net
 ||taweet.com
 ||tbcollege.org
@@ -5797,6 +5823,9 @@ www.aolnews.com
 ||tg-me.com
 ||tg.dev
 ||tgstat.com
+||thaiexaminer.com
+||thaipbsworld.com
+||thaipublica.org
 ||the-sun.com
 ||theage.com.au
 ||theatlantic.com
@@ -6008,6 +6037,7 @@ www.aolnews.com
 ||tokenplus.app
 ||tokyo-247.com
 ||tokyo-hot.com
+||tokyo-np.co.jp
 ||tokyo-porn-tube.com
 ||tokyocn.com
 ||tomp3.cc
@@ -6200,6 +6230,7 @@ www.aolnews.com
 ||twtrland.com
 ||twttr.com
 ||tx.me
+||txbiz.tv-tokyo.co.jp
 ||txxx.com
 ||tybio.com.tw
 ||tyc.edu.tw

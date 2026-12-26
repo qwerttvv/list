@@ -363,6 +363,7 @@ cnbc.com
 dns-stuff.com
 dns1.us
 google.nl
+smartnews.com
 dssott.com.akamaized.net
 mercari.com
 fast.com
@@ -652,6 +653,7 @@ google.rs
 b.hatena.ne.jp
 google.com.cu
 google.cd
+gunosy.com
 google.mv
 google.com.vc
 google.by
@@ -899,6 +901,7 @@ crackle.com
 likr.tw
 openlibrary.org
 myip.com
+nifty.com
 engadget.com
 lobstertube.com
 google.nr
@@ -1003,6 +1006,7 @@ thinkwithgoogle.com
 zyxel.com
 ground.news
 faz.net
+newspicks.com
 who.is
 yomiuri.co.jp
 lemonde.fr
@@ -1136,6 +1140,8 @@ vrchat.com
 dyndns.pro
 mobile01.com
 skykiwi.com
+nishinippon.co.jp
+news.livedoor.com
 nuuvem.com
 ift.tt
 cari.com.my
@@ -1210,6 +1216,7 @@ fb.watch
 swagbucks.com
 overcast.fm
 hardwarezone.com.sg
+newsdig.tbs.co.jp
 raindrop.io
 cdn.printfriendly.com
 hola.com
@@ -1289,6 +1296,7 @@ usmc.mil
 stc.com.sa
 csis.org
 hootsuite.com
+diamond.jp
 androidtv.com
 ipfire.org
 experience.arcgis.com
@@ -1312,6 +1320,7 @@ filesor.com
 moneydj.com
 orgfree.com
 ladbrokes.com
+bunshun.jp
 malaysiakini.com
 googlee.com
 on.cc
@@ -1473,6 +1482,7 @@ thehansindia.com
 gemini.com
 blogspot.fr
 amnesty.org
+news.ntv.co.jp
 about.me
 google.hk
 hdzog.com
@@ -1494,6 +1504,7 @@ waymo.com
 nodeseek.com
 www.dmm.com
 ow.ly
+president.jp
 biggo.com.tw
 ibtimes.com
 upbit.com
@@ -1556,6 +1567,7 @@ goldenfrog.com
 nationalinterest.org
 comefromchina.com
 ebc.net.tw
+tokyo-np.co.jp
 vod-abematv.akamaized.net
 enca.com
 chinapress.com.my
@@ -1676,10 +1688,12 @@ torlock.com
 blogspot.nl
 lifesitenews.com
 sokmil.com
+hokkaido-np.co.jp
 newtalk.tw
 gagaoolala.com
 you.com
 alphaporno.com
+j-cast.com
 torrentleech.org
 businessweekly.com.tw
 freeoz.org
@@ -1813,6 +1827,7 @@ worldpopulationreview.com
 blog.de
 streamate.com
 pinterest.com.mx
+kyoto-np.co.jp
 korea.net
 googlefiber.net
 twkan.com
@@ -1821,6 +1836,7 @@ taiwannews.com.tw
 eesti.ee
 paltalk.com
 duplicati.com
+chugoku-np.co.jp
 jkforum.net
 aenhancers.com
 voy.com
@@ -1852,6 +1868,7 @@ olelive.com
 video.foxbusiness.com
 npa.go.jp
 zippyshare.com
+jbpress.ismedia.jp
 lbank.info
 halktv.com.tr
 disk.yandex.com
@@ -2009,11 +2026,13 @@ data18.com
 extmatrix.com
 sina.com.hk
 ntdtv.com.tw
+kanaloco.jp
 darpa.mil
 moviefap.com
 blogspot.kr
 ivpn.net
 ctinews.com
+chibanippo.co.jp
 dongtaiwang.com
 opencritic.com
 obyte.org
@@ -2086,6 +2105,7 @@ crocotube.com
 overplay.net
 mnews.tw
 lingualeo.com
+businessinsider.jp
 penthouse.com
 wearn.com
 memes.tw
@@ -2319,7 +2339,9 @@ twttr.com
 newstimes.com
 wujieliulan.com
 tigerbbs.com
+taronews.tw
 imb.org
+cnews.com.tw
 rapidmoviez.com
 vidlii.com
 tbsn.org
@@ -2378,6 +2400,7 @@ tv.com
 aceros-de-hispania.com
 winning11.com
 bird.so
+txbiz.tv-tokyo.co.jp
 bcmorning.com
 minkch.com
 funp.com
@@ -2451,6 +2474,7 @@ conoha.jp
 wearehairy.com
 kinmen.travel
 j.mp
+chiangraitimes.com
 libgen.is
 googleplay.com
 fastestvpn.com
@@ -2721,6 +2745,7 @@ animeshippuuden.com
 animezilla.com
 aniscartujo.com
 annas-archive.li
+anntw.com
 anontext.com
 anonymise.us
 anonymitynetwork.com
@@ -3292,7 +3317,6 @@ cn.shafaqna.com
 cn.theaustralian.com.au
 cn6.eu
 cnbbnews.wordpress.com
-cnineu.com
 cnnews.chosun.com
 cnpolitics.org
 cnproxy.com
@@ -3857,7 +3881,6 @@ ftx.com
 fuchsia.dev
 fuckccp.com
 fuckccp.xyz
-fuckgfw.org
 fulione.com
 fullerconsideration.com
 fullservicegame.com
@@ -4314,6 +4337,7 @@ hwayue.org.tw
 hxwk.org
 hyperrate.com
 hysteria.network
+i-meihua.com
 i.111666.best
 i1.hk
 i2p2.de
@@ -4523,6 +4547,7 @@ kagyu.org.za
 kagyunews.com.hk
 kagyuoffice.org
 kagyuoffice.org.tw
+kaigpt.ai
 kakaocorp.com
 kannewyork.com
 kanshifang.com
@@ -5209,6 +5234,7 @@ pinterest.at
 pinterest.cl
 pinterest.ie
 pinterest.nl
+pinview.com.tw
 pipii.tv
 piring.com
 pixelqi.com
@@ -5615,6 +5641,7 @@ sleazydream.com
 slheng.com
 slickvpn.com
 slides.new
+slownews.com
 slutmoonbeam.com
 slyip.com
 sm-miracle.com
@@ -5795,6 +5822,7 @@ taiwannation.com
 taiwannation.com.tw
 taiwanncf.org.tw
 taiwanplus.com
+taiwantimes.com.tw
 taiwantoday.tw
 taiwantp.net
 taiwanyes.ning.com
@@ -5855,6 +5883,9 @@ tew.org
 tfc-taiwan.org.tw
 tfd.org.tw
 tfiflve.com
+thaiexaminer.com
+thaipbsworld.com
+thaipublica.org
 theatrum-belli.com
 theb.ai
 thebcomplex.com
