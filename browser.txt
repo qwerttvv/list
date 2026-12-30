@@ -437,7 +437,6 @@ www.aolnews.com
 ||2047.name
 ||2047.one
 ||2049bbs.xyz
-||21andy.com
 ||21join.com
 ||21pron.com
 ||21sextury.com
@@ -3505,7 +3504,6 @@ www.aolnews.com
 ||ipify.org
 ||ipjetable.net
 ||ipobar.com
-||ipoock.com
 ||ippotv.com
 ||ipredator.se
 ||iptv.com.tw
@@ -3534,7 +3532,6 @@ www.aolnews.com
 ||israbox.com
 ||issues.chromium.org
 ||issuu.com
-||istef.info
 ||istiqlalhewer.com
 ||istockphoto.com
 ||isuntv.com
@@ -6023,6 +6020,7 @@ www.aolnews.com
 ||tkcs-collins.com
 ||tma.co.jp
 ||tmagazine.com
+||tmgm.com
 ||tmpp.org
 ||tn1.shemalez.com
 ||tn2.shemalez.com
@@ -6497,6 +6495,7 @@ www.aolnews.com
 ||vrporn.com
 ||vrsmash.com
 ||vscc.org.tw
+||vtmarkets.com
 ||vtunnel.com
 ||vultryhw.com
 ||vyprvpn.com
