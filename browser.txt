@@ -620,6 +620,7 @@ www.aolnews.com
 ||aiosearch.com
 ||aiph.net
 ||airconsole.com
+||airforce.com
 ||airitilibrary.com
 ||airuniversity.af.edu
 ||airvpn.org
@@ -696,6 +697,7 @@ www.aolnews.com
 ||androidapksfree.com
 ||androidcombo.com
 ||androidify.com
+||androidpolice.com
 ||androidtv.com
 ||angela-merkel.de
 ||angelfire.com
@@ -1854,6 +1856,7 @@ www.aolnews.com
 ||deepmind.com
 ||deepmind.google
 ||deezer.com
+||defense.gov
 ||definebabe.com
 ||deja.com
 ||delcamp.net
@@ -1949,6 +1952,7 @@ www.aolnews.com
 ||doctorvoice.org
 ||documentingreality.com
 ||dogfartnetwork.com
+||dogpile.com
 ||doh.sb
 ||dojin.com
 ||dola.com
@@ -2206,6 +2210,7 @@ www.aolnews.com
 ||eyevio.jp
 ||eyny.com
 ||ezpeer.com
+||ezsub.com
 ||ezua.com
 ||f-droid.org
 ||f2pool.com
@@ -2640,6 +2645,7 @@ www.aolnews.com
 ||gettrials.com
 ||gettyimages.ae
 ||gettyimages.ca
+||gettyimages.co.uk
 ||gettyimages.de
 ||gettyimages.hk
 ||gettyimages.in
@@ -3081,6 +3087,7 @@ www.aolnews.com
 ||h5dm.com
 ||hacg.li
 ||hacg.me
+||hack.chat
 ||hacken.cc
 ||hacker.org
 ||hackmd.io
@@ -3129,6 +3136,7 @@ www.aolnews.com
 ||heeact.edu.tw
 ||hegre-art.com
 ||hegre.com
+||heise.de
 ||helixstudios.net
 ||helloandroid.com
 ||helloavgirls.com
@@ -3460,6 +3468,7 @@ www.aolnews.com
 ||indsr.org.tw
 ||inews-api.tvb.com
 ||info-graf.fr
+||informat.ro
 ||infosec.exchange
 ||infura.io
 ||inherit.live
@@ -3686,6 +3695,7 @@ www.aolnews.com
 ||kaotic.com
 ||karayou.com
 ||kards.com
+||kardz.com
 ||karmapa-teachings.org
 ||karmapa.org
 ||kathmandupost.com
@@ -3991,6 +4001,7 @@ www.aolnews.com
 ||manta.com
 ||manus.im
 ||manyvoices.news
+||mapcarta.com
 ||mapy.com
 ||marc.info
 ||marguerite.su
@@ -4408,6 +4419,7 @@ www.aolnews.com
 ||newthuhole.com
 ||newyorker.com
 ||newyorktimes.com
+||nexitallysafe.com
 ||nexon.com
 ||next11.co.jp
 ||nextapple.com
@@ -4480,6 +4492,7 @@ www.aolnews.com
 ||nordwangluo.com
 ||nos.nl
 ||nostr.build
+||nostr.com
 ||nostr.land
 ||nostr.wine
 ||note.com
@@ -4573,6 +4586,7 @@ www.aolnews.com
 ||oculus.com
 ||oculuscdn.com
 ||odysee.com
+||odysseia.site
 ||oex.com
 ||offbeatchina.com
 ||officeoftibet.com
@@ -4718,6 +4732,7 @@ www.aolnews.com
 ||pao-pao.net
 ||paradisehill.cc
 ||paradisepoker.com
+||pari.cafe
 ||parkansky.com
 ||parler.com
 ||parse.com
@@ -5293,6 +5308,7 @@ www.aolnews.com
 ||sehuatang.org
 ||sejie.com
 ||seju.life
+||semafor.com
 ||send.firefox.com
 ||sendsmtp.com
 ||sendspace.com
@@ -5566,6 +5582,7 @@ www.aolnews.com
 ||sspanel.net
 ||sspanel.org
 ||ssr.tools
+||ssrn.com
 ||ssrshare.com
 ||ssrshare.us
 ||ssrtool.com
@@ -5690,6 +5707,7 @@ www.aolnews.com
 ||syncback.com
 ||syndicatedsearch.goog
 ||synergyse.com
+||synthid.com
 ||syosetu.com
 ||sysub.com
 ||sytes.net
@@ -6528,6 +6546,7 @@ www.aolnews.com
 ||want-daily.com
 ||wanz-factory.com
 ||wapedia.mobi
+||war.gov
 ||warroom.org
 ||waselpro.com
 ||washeng.net

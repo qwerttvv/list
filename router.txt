@@ -964,6 +964,7 @@ threads.net
 ettoday.net
 bookwalker.jp
 telegram.dog
+heise.de
 gamer.com.tw
 gate.com
 bbs-api-os.hoyolab.com
@@ -1036,6 +1037,7 @@ drtuber.com
 nutaku.net
 notify.dropboxapi.com
 rutracker.org
+ssrn.com
 xda-developers.com
 feedly.com
 softether.org
@@ -1230,6 +1232,7 @@ cnyes.com
 vaticannews.va
 doom9.org
 justpaste.it
+defense.gov
 spicychat.ai
 huaren.us
 catchgod.com
@@ -1279,10 +1282,12 @@ registry.google
 tunnels.api.visualstudio.com
 facebookmail.com
 udn.com.tw
+gettyimages.co.uk
 1lib.sk
 youmaker.com
 madthumbs.com
 zh.wikiquote.org
+mapcarta.com
 radiojar.com
 kingstone.com.tw
 trendsmap.com
@@ -1627,6 +1632,7 @@ rti.org.tw
 91porny.com
 aol.co.uk
 i24news.tv
+nostr.com
 blogspot.pt
 octocaptcha.com
 itiger.com
@@ -1667,6 +1673,7 @@ igcd.net
 wetplace.com
 newmitbbs.com
 cc.com
+androidpolice.com
 1point3acres.com
 parse.com
 afreecatv.com
@@ -1697,6 +1704,7 @@ z-lib.gd
 apk.tw
 renminbao.com
 ytn.co.kr
+war.gov
 ctee.com.tw
 about.me
 matichon.co.th
@@ -1893,6 +1901,7 @@ yobt.com
 linksalpha.com
 dunyabulteni.net
 apkmonk.com
+semafor.com
 hotair.com
 gaforum.org
 thestandard.com.hk
@@ -2266,6 +2275,7 @@ cnbeta.com.tw
 search.aol.com
 shattered.io
 epochtimes-romania.com
+dogpile.com
 generated.photos
 getmonero.org
 movie.eroterest.net
@@ -2464,6 +2474,7 @@ fountmedia.io
 imb.org
 chat.com
 bloglines.com
+airforce.com
 zi.media
 captainfawcett.com
 taiwanstay.net.tw
@@ -2547,6 +2558,7 @@ catholic.org.tw
 antpool.com
 weavai.app
 slides.com
+informat.ro
 getuploader.com
 mobatek.net
 9marks.org
@@ -3725,6 +3737,7 @@ exrates.me
 extremetube.com
 eyevio.jp
 ezpeer.com
+ezsub.com
 f8.com
 facebook.design
 facebook.hu
@@ -4173,6 +4186,7 @@ h528.com
 h5dm.com
 hacg.li
 hacg.me
+hack.chat
 hacken.cc
 hackthatphone.net
 hahlo.com
@@ -4587,6 +4601,7 @@ kanzhongguo.com
 kanzhongguo.eu
 karayou.com
 kards.com
+kardz.com
 karmapa-teachings.org
 karmapa.org
 kawaiikawaii.jp
@@ -5043,6 +5058,7 @@ newstapa.org
 newstarnet.com
 newtaiwan.com.tw
 newthuhole.com
+nexitallysafe.com
 next11.co.jp
 nextcli.com
 nextdigital.com.hk
@@ -5120,6 +5136,7 @@ obutu.com
 oclp.hk
 ocreampies.com
 october-review.org
+odysseia.site
 oex.com
 offbeatchina.com
 officeoftibet.com
@@ -5205,6 +5222,7 @@ pandavpn-jp.com
 pandavpnpro.com
 pao-pao.net
 paradisepoker.com
+pari.cafe
 parkansky.com
 parsevideo.com
 partnerstack.xyz
@@ -5812,6 +5830,7 @@ sydney.bing.com
 sylfoundation.org
 syncback.com
 synergyse.com
+synthid.com
 sysub.com
 sytes.net
 szetowah.org.hk
